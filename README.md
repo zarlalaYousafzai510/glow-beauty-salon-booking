@@ -1,16 +1,90 @@
-# React + Vite
+# Glow Beauty Salon Booking System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive React-based booking interface for Glow Beauty Salon. Customers can explore salon services, view available staff, select an appointment date and time, and book appointments online.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- View available salon services and prices.
+- View salon staff and their specializations.
+- Select a service and preferred staff member.
+- Choose an appointment date and time.
+- Submit bookings through the Laravel REST API.
+- Display successful booking messages.
+- Show errors when a booking slot is unavailable.
+- Responsive design for desktop and mobile devices.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- JavaScript
+- Tailwind CSS
+- Axios
+- Laravel REST API
+- MySQL
 
-## Expanding the Oxlint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/zarlalaYousafzai510/glow-beauty-salon-booking.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd glow-beauty-salon-booking
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal, usually:
+
+`http://localhost:5173`
+
+## Backend API
+
+This frontend connects to a Laravel REST API.
+
+The backend must be running for services, staff, and booking functionality to work.
+
+API endpoints:
+
+- `GET /api/services` – Fetch salon services.
+- `GET /api/staff` – Fetch salon staff.
+- `POST /api/bookings` – Create a new booking.
+
+The API base URL is configured in `src/api.js`.
+
+## Project Structure
+
+```text
+glow-salon-frontend/
+│
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── api.js
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## Developer
+
+Developed as part of the Ezitech Full Stack Development Internship.
