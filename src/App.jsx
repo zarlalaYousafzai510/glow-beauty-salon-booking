@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from 'react'
 import api from './api'
+import AdminDashboard from './admin/AdminDashboard'
 
 const times = [
   '10:00 AM', '11:00 AM', '12:00 PM',
@@ -262,6 +263,9 @@ function App() {
     }
   }
 
+  if (window.location.pathname.replace(/\/+$/, '') === '/admin') {
+  return <AdminDashboard />
+  }
   return (
     <div className="min-h-screen bg-[#fffaf7] text-gray-800">
 
