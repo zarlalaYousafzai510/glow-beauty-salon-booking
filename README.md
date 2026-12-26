@@ -1,90 +1,33 @@
-# Glow Beauty Salon Booking System
+# Glow Beauty Salon Booking Frontend
 
-A responsive React-based booking interface for Glow Beauty Salon. Customers can explore salon services, view available staff, select an appointment date and time, and book appointments online.
+React 19 + Vite customer booking website for the full stack Glow Beauty Salon system. The complete setup, API, environment, deployment, and admin handoff guide is in the [backend repository README](https://github.com/zarlalaYousafzai510/glow-salon-api#readme).
 
-## Features
+## Live website and API
 
-- View available salon services and prices.
-- View salon staff and their specializations.
-- Select a service and preferred staff member.
-- Choose an appointment date and time.
-- Submit bookings through the Laravel REST API.
-- Display successful booking messages.
-- Show errors when a booking slot is unavailable.
-- Responsive design for desktop and mobile devices.
+- Website: https://glow-beauty-salon-booking.vercel.app/
+- API: https://glow-salon-api.wasmer.app/api
+- Backend source and full system documentation: https://github.com/zarlalaYousafzai510/glow-salon-api
 
-## Technologies Used
+## Local frontend setup
 
-- React.js
-- Vite
-- JavaScript
-- Tailwind CSS
-- Axios
-- Laravel REST API
-- MySQL
-
-## Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/zarlalaYousafzai510/glow-beauty-salon-booking.git
-```
-
-### 2. Open the project folder
-
-```bash
-cd glow-beauty-salon-booking
-```
-
-### 3. Install dependencies
+Requirements: Node.js 20.19+ or 22.12+ and npm. Start the Laravel API locally first (see the backend README), then:
 
 ```bash
 npm install
 ```
 
-### 4. Start the development server
+Create `.env.local`:
+
+```dotenv
+VITE_API_URL=http://127.0.0.1:8000/api
+```
+
+Start the dev server:
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal, usually:
+Open the address Vite prints, usually `http://localhost:5173`. To create an optimized production bundle, run `npm run build`.
 
-`http://localhost:5173`
-
-## Backend API
-
-This frontend connects to a Laravel REST API.
-
-The backend must be running for services, staff, and booking functionality to work.
-
-API endpoints:
-
-- `GET /api/services` – Fetch salon services.
-- `GET /api/staff` – Fetch salon staff.
-- `POST /api/bookings` – Create a new booking.
-
-The API base URL is configured in `src/api.js`.
-
-## Project Structure
-
-```text
-glow-salon-frontend/
-│
-├── public/
-├── src/
-│   ├── App.jsx
-│   ├── api.js
-│   ├── index.css
-│   └── main.jsx
-│
-├── index.html
-├── package.json
-├── vite.config.js
-└── README.md
-```
-
-## Developer
-
-Developed as part of the Ezitech Full Stack Development Internship.
+The live build uses the Wasmer API URL configured in `src/api.js`; `VITE_API_URL` is used for local development.
